@@ -3,6 +3,8 @@
 
 ## 価値最大化を目標とする公表計画
 
+**高次元研究との分担（2026-12-12）：** 任意次元のactual KE–GH極限の無条件証明は [kaehler-einstein-degeneration の現行研究方針](https://github.com/uedakazushi/kaehler-einstein-degeneration/blob/main/00_research_plan.md) を正本とし、同repoの新規研究の最優先課題とする。本repoは複素次元2の公表準備・証明の正本を維持し、高次元の新規解析を重複管理しない。既存曲面成果の公表計画は高次元GHの完成条件ではなく、高次元GHとactual Lagrangian同時実現を区別する。
+
 数学的重要性、新規性、理解の深化、応用可能性、正確性、読者による検証、実現可能性を総合して研究全体の価値を最大化する。現在の主軸は、actual負KE形式上の同じLagrangian射影による全域GH実現と、固定SNC補空間の距離・実球体積漸近である。従来の五篇の順序、論文数、特定の証明経路、未解決atlasの完成をそれ自体の目標にしない。有効な一般存在定理、条件付き結果、反例・障害と再現資産は保持する。
 
 三研究の公表計画の正本を本節に置き、各repoの研究方針には担当する実行項目を記す。証明は担当repo、正確な依存関係は `research/ke-dependencies.md`、短い到達点と優先順位はresearch-hubを正本とする。
