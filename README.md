@@ -3,7 +3,7 @@
 
 **各固定次数 \(d\ge5\) の一般位置全平面退化について、actual負Kähler–Einstein形式の大域Lagrangian torus fibrationが、径の尺度のGH極限を実現する定理の証明を主稿に置いている。** 同じ写像 \(f_t=p_T\pi_t\) の全曲面ambient距離に関する一様distortionと、特異fiberを含む全fiber合併の収縮を扱う。主定理の証明鎖を対象を区切って複数担当で内部点検している。形式証明、全主稿・全外部入力の包括的再監査、外部査読、新規性の網羅的確認は未実施である。**このリポジトリは複素次元2専用**。三次元の研究は [threefold-lagrangian-torus-fibration](https://github.com/uedakazushi/threefold-lagrangian-torus-fibration) を正本とする。
 
-**高次元GH研究との分担（2026-12-12）：** 任意次元のactual KE–GH極限の無条件証明は [kaehler-einstein-degeneration の現行研究方針](https://github.com/uedakazushi/kaehler-einstein-degeneration/blob/main/00_research_plan.md) を正本とし、同repoの新規研究の最優先課題とする。本repoは複素次元2の公表準備・証明の正本を維持し、高次元の新規解析を重複管理しない。既存曲面成果の公表計画は高次元GHの完成条件ではなく、高次元GHとactual Lagrangian同時実現を区別する。
+**高次元研究との分担（2026-12-12）：** 任意次元のactual KE–Lagrangian fibrationと同じ合成射影によるGH・確率測度極限の同時実現は [kaehler-einstein-degeneration の現行研究方針](https://github.com/uedakazushi/kaehler-einstein-degeneration/blob/main/00_research_plan.md) を正本とし、最優先の新規研究とする。GH単独は中間目標であり、Lagrangian構成は並行して進める。 本repoは複素次元2の証明・公表準備を正本として維持し、actual Moser・共通作用・core・同じ射影の距離評価を高次元研究へ供給する。高次元の新規証明を重複管理せず、依存する訂正は担当repoへ反映する。
 
 **公表計画：** 数学的価値の最大化を基準に、曲面P0・Part IVの最小局所解析・Part Iの距離と実球体積漸近を優先する。[研究方針](00_research_plan.md)に実行順序・達成基準・担当を記した。中心定理の構成、入力の範囲、先行研究との差を確定し、五次・六次の同じ射影のatlas/GH/測度を中心成果へ統合する。任意の先指定germs・一般weightsや条件付き拡張は独立した完成基準で扱う。
 
